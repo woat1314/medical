@@ -1,0 +1,7 @@
+{
+  "name": "MediFlow (药续达)",
+  "description": "Smart medication subscription and auto-ordering platform for chronic disease management.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
